@@ -5,7 +5,7 @@
 
 ---
 
-### &lt; 🚀 Quem sou eu /&gt;
+### <div align="center">&lt; 🚀 Minha Experiência /&gt;</div>
 
 <img src="https://raw.githubusercontent.com/MicaelliMedeiros/micaellimedeiros/master/image/computer-illustration.png" alt="ilustração de um computador" width="400" align="right">
 
@@ -15,7 +15,7 @@
 
 <br clear="right">
 
-<!-- ---
+---
 
 ### &lt; 💻 Projetos Relevantes /&gt;
 
@@ -34,11 +34,11 @@
       </a>
     </td>
   </tr>
-</table> -->
+</table>
 
 ---
 
-## &lt; 👨‍💻🔧 Meu conjunto de habilidades /&gt;
+## <div align="center">&lt; 👨‍💻🔧 Meu conjunto de habilidades /&gt;</div>
 
 <table width="100%" style="border: none;" align="center">
   <tr style="border: none;">
@@ -86,7 +86,7 @@
 
 ---
 
-<!-- ### &lt; 📊 GitHub Stats /&gt;
+### <div align="center">&lt; 📊 GitHub Stats /&gt;</div>
 
 <div align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Victor-Sarris&theme=default" width="100%">
@@ -99,4 +99,4 @@
       <td><img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExd3c4ZTl2MDY0eWp4NTR6Z212bndwMzZnZXN6N2ltNmluOTZqZ2J0cSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/MfGOjkEtoyMgFcxCSz/giphy.gif" width="160" align="right"></td>
     </tr>
   </table>
-</div> -->
+</div>
