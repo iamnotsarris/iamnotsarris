@@ -40,7 +40,7 @@
 
 ## &lt; 👨‍💻🔧 Meu conjunto de habilidades /&gt;
 
-<table width="100%" style="border: none;">
+<table width="100%" style="border: none;" align="center">
   <tr style="border: none;">
     <td valign="top" width="33%" align="center" style="border: none;">
       <h3>Frontend</h3>
