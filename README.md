@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=56&duration=1&pause=100000&color=F00JH43&center=true&vCenter=true&repeat=false&width=500&height=70&lines=Victor+SArrís" alt="Enzo Paulino" />
+<img src="https://readme-typing-svg.demolab.com?font=Bebas+Neue&size=56&duration=1&pause=100000&color=F00000&center=true&vCenter=true&repeat=false&width=500&height=70&lines=Victor+Sarrís" alt="Victor Sarrís" />
 
 **Desenvolvedor web · IOT**<br/>
 <sub>Floriano, PI · disponível para trabalho · open to work</sub>
