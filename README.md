@@ -1,6 +1,6 @@
 <div align="center">
   <!-- GIF de Fundo -->
-  <img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExcGlqMm1uOWFybGRxYmRldnNzbDdhNnhmbnBiejRsdnR5dnhuNDZjMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/37IzUsLdfChayL5uyA/giphy.gif" width="100%" />
+  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExd29yMzY1eWg5bTBtbG0xaGQ2OXA0YTYzdmVsdHBmaGd5ODlpZGk4NiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/8Vwp1YTPgyYuHOKt4K/giphy.gif" width="100%" />
 
   <br />
   <br />
@@ -99,6 +99,10 @@ Sou movido por resolver problemas com tecnologia — do firmware embarcado ao fr
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzR6aW85dWd0aWhsaDBiMmxrcGlkN3loN3RzZ28ybDdrOWJqdjJpNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xTiTnxpQ3ghPiB2Hp6/giphy.gif" width="100%" />
   <p><i>Sempre em busca da próxima grande descoberta...</i></p>
 </div>
+
+  <br />
+  <br />
+  <br />
 
 <p align="center">
   Feito com ☕ e código.
