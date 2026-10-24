@@ -97,12 +97,11 @@ Sou movido por resolver problemas com tecnologia — do firmware embarcado ao fr
 
 <div align="center">
   <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzR6aW85dWd0aWhsaDBiMmxrcGlkN3loN3RzZ28ybDdrOWJqdjJpNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xTiTnxpQ3ghPiB2Hp6/giphy.gif" width="100%" />
-  <p><i>Sempre em busca da próxima grande descoberta...</i></p>
-</div>
 
   <br />
   <br />
-  <br />
+  <p><i>Sempre em busca da próxima grande descoberta...</i></p>
+</div>
 
 <p align="center">
   Feito com ☕ e código.
