@@ -37,7 +37,7 @@ I'm driven by solving problems with technology — from embedded firmware to the
 
 My GitHub activity and contributions can be viewed directly on my profile.
 
-<a href="https://github.com/EmillySatiro">
+<a href="https://github.com/iamnotsarris">
   <img src="https://img.shields.io/badge/GitHub-iamnotsarris-181717?style=for-the-badge&logo=github"/>
 </a>
 
