@@ -1,81 +1,51 @@
-<div align="center">
-  <!-- GIF de Fundo -->
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExbGN5N3hxdHlpdnk0a3ZwZjlhYXc0Z2t2Nmp6ZGs5bHNobzBlMndxbyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/liUhPmZdArpYc/giphy.gif" width="100%" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2e00fdcc&height=120&section=header"/>
 
-  <br />
-  <br />
-  <br />
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Staatliches&size=50&pause=1000&color=2e00fdcc&center=true&vCenter=true&width=1000&lines=Victor+Sarrís;Full+Stack+Developer;AI+Researcher;Computer+Vision+%7C+Deep+Learning)](https://git.io/typing-svg)
+
+</div>
+
+> **Technology in Systems Analysis and Development IFPI | AI Researcher in Computer Vision & Deep Learning | Full Stack Developer**
 
 ---
 
-### 🌿 Sobre Mim
+### 🌿 About Me
 
-> _Formado em **TADS** (Tecnologia em Análise e Desenvolvimento de Sistemas) em 2026 pelo **IFPI – Campus Floriano**, egresso da residência tecnológica da **Embarcatech**. Atualmente atuo como desenvolvedor interino em Floriano, na Secretaria de Saúde._
+> _Graduated in **TADS** (Technology in Systems Analysis and Development) in 2026 from **IFPI – Floriano Campus**, graduated from the technological residency at **Embarcatech**. I currently work as an interim developer in Floriano, at the Health Department._
 
-Sou movido por resolver problemas com tecnologia — do firmware embarcado ao front-end. Gosto de unir **IoT** e **desenvolvimento web** para criar soluções que saem do papel e chegam em quem precisa. 🍃
+I'm driven by solving problems with technology — from embedded firmware to the front-end. I like to combine **IoT** and **web development** to create solutions that are on paper and accurate. 🍃
 
 ---
 
 ### 🎯 No radar agora
 
-- 🏥 Desenvolvendo soluções para a **Secretaria de Saúde de Floriano**
-- 📡 Aprofundando conhecimentos em **IoT e sistemas embarcados**
+- 🏥 Developing solutions for the **Floriano Health Department**
+- 📡 Deepening knowledge in **IoT and embedded systems**
 - 🌱 _Refusing to be the same as yesterday._
 
 ---
 
-### 🛠️ Minha Oficina (Skills)
-
-#### **✨ Intelligence**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
-</p>
-
-#### **💻 Full-Stack Craft**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-</p>
-
-#### **🔧 Ferramentas**
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" />
-</p>
-
----
-
-### 📊 Estatísticas
-
-<div align="center">
-
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=iamnotsarris&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=iamnotsarris&layout=compact&theme=tokyonight&hide_border=true&langs_count=6" alt="Top Languages" />
-
-  <br/>
-
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=iamnotsarris&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
----
-
-<div align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNzR6aW85dWd0aWhsaDBiMmxrcGlkN3loN3RzZ28ybDdrOWJqdjJpNCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/xTiTnxpQ3ghPiB2Hp6/giphy.gif" width="100%" />
-
-  <br />
-  <br />
-  <p><i>Sempre em busca da próxima grande descoberta...</i></p>
-</div>
+# ⚙️ Technologies
 
 <p align="center">
-  Feito com ☕ e código.
+<img src="https://skillicons.dev/icons?i=python,c,js,ts,react,fastapi,flask,docker,postgres,sqlite,linux,git,figma,tensorflow,pytorch,vscode" />
 </p>
+
+---
+
+
+My GitHub activity and contributions can be viewed directly on my profile.
+
+<a href="https://github.com/EmillySatiro">
+  <img src="https://img.shields.io/badge/GitHub-EmillySatiro-181717?style=for-the-badge&logo=github"/>
+</a>
+
+
+# 🌐 Connect with Me
+
+<div align="center">
+
+<a href="mailto:devvictorsarris@gmail.com">
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2e00fdcc&height=120&section=footer"/>
