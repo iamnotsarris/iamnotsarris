@@ -1,8 +1,8 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2e00fdcc&height=120&section=header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=dc2626cc&height=120&section=header"/>
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Staatliches&size=50&pause=1000&color=2e00fdcc&center=true&vCenter=true&width=1000&lines=Victor+Sarrís;Full+Stack+Developer;AI+Researcher;Computer+Vision+%7C+Deep+Learning)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Staatliches&size=50&pause=1000&color=dc2626&center=true&vCenter=true&width=1000&lines=Victor+Sarrís;Full+Stack+Developer;AI+Researcher;Computer+Vision+%7C+Deep+Learning)](https://git.io/typing-svg)
 
 </div>
 
@@ -18,7 +18,7 @@ I'm driven by solving problems with technology — from embedded firmware to the
 
 ---
 
-### 🎯 No radar agora
+### 🎯 On the radar now
 
 - 🏥 Developing solutions for the **Floriano Health Department**
 - 📡 Deepening knowledge in **IoT and embedded systems**
@@ -48,4 +48,4 @@ My GitHub activity and contributions can be viewed directly on my profile.
 
 <a href="mailto:devvictorsarris@gmail.com">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=2e00fdcc&height=120&section=footer"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=dc2626cc&height=120&section=footer"/>
