@@ -42,8 +42,6 @@ My GitHub activity and contributions can be viewed directly on my profile.
 </a>
 
 
-# 🌐 Connect with Me
-
 <div align="center">
 
 <a href="mailto:devvictorsarris@gmail.com">
